@@ -1,0 +1,5 @@
+[workspace]
+members = [
+    "src/basic_dapp_backend"
+]
+resolver = "2"

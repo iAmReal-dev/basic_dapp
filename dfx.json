@@ -1,0 +1,27 @@
+{
+  "canisters": {
+    "basic_dapp_backend": {
+      "candid": "src/basic_dapp_backend/basic_dapp_backend.did",
+      "package": "basic_dapp_backend",
+      "type": "rust"
+    },
+    "basic_dapp_frontend": {
+      "dependencies": [
+        "basic_dapp_backend"
+      ],
+      "source": [
+        "src/basic_dapp_frontend/dist"
+      ],
+      "type": "assets",
+      "workspace": "basic_dapp_frontend"
+    }
+  },
+  "defaults": {
+    "build": {
+      "args": "",
+      "packtool": ""
+    }
+  },
+  "output_env_file": ".env",
+  "version": 1
+}
