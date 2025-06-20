@@ -1,0 +1,31 @@
+```
+└── 📁basic_dapp
+    └── 📁src
+        └── 📁basic_dapp_backend
+            └── basic_dapp_backend.did
+            └── Cargo.toml
+            └── 📁src
+                └── lib.rs
+        └── 📁basic_dapp_frontend
+            └── 📁assets
+                └── .ic-assets.json5
+                └── favicon.ico
+            └── index.html
+            └── package.json
+            └── 📁src
+                └── App.js
+                └── index.scss
+                └── logo2.svg
+                └── main.js
+                └── vite-env.d.ts
+            └── tsconfig.json
+            └── vite.config.js
+    └── .gitignore
+    └── Cargo.lock
+    └── Cargo.toml
+    └── dfx.json
+    └── package-lock.json
+    └── package.json
+    └── README.md
+    └── tsconfig.json
+```

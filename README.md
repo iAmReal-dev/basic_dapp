@@ -4,6 +4,8 @@ Welcome to your new `basic_dapp` project and to the Internet Computer developmen
 
 To get started, you might want to explore the project directory structure and the default configuration file. Working with this project in your development environment will not affect any production deployment or identity tokens.
 
+<img src="./image.png">
+
 To learn more before you start working with `basic_dapp`, see the following documentation available online:
 
 - [Quick Start](https://internetcomputer.org/docs/current/developer-docs/setup/deploy-locally)
